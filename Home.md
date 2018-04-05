@@ -18,7 +18,13 @@
 - Obtain CSS code from Instructor and validated and Built it successfully.
 - Topology Finalized for evaluation and Our team selected two topologies for implementation
     1) Error effect in wireless network on CSS.
+-        (**SENDER**)_______p2p_______(**AP**)--------wireless-with-error------------(**RECEIVER**) 
+
     2) Congestion effect in Wireless network on CSS.
+-     (**SENDER**)_______p2p_____|
+      (**SENDER**)_______p2p____(**ROUTER**)____________p2p______________(**AP**)----------wireless---------(**RECEIVER**)
+      (**SENDER**)_______p2p_____|
+
 
 
 
