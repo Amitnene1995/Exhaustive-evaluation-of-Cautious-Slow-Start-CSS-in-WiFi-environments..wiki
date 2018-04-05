@@ -5,4 +5,14 @@
 - Added Course Instructor as a collaborator.
 - Read paper on Cautious Slow Start
 
+### Week 2 (March 18-24, 2018)
+- Discussed Cautious Slow Start Algorithm with Mohit Sir.
+- Insights gained by discussing about working of CSS in different scenarios.
+- Got Validated our understanding of CSS from instructor.
 
+
+
+
+
+
+.
