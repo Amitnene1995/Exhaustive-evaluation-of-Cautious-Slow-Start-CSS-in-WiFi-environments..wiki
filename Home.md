@@ -10,6 +10,15 @@
 - Insights gained by discussing about working of CSS in different scenarios.
 - Got Validated our understanding of CSS from instructor.
 
+### Week 3 (March 25-31, 2018)
+- Discussion about different topologies for testing CSS under different Scenarios among class groups.
+- Stared Reading Topology code in NS-3.
+
+### Week 4 (April 1-7, 2018)
+- Obtain CSS code from Instructor and validated and Built it successfully.
+- Topology Finalized for evaluation and Our team selected two topologies for implementation
+    1) Error effect in wireless network on CSS.
+    2) Congestion effect in Wireless network on CSS.
 
 
 
